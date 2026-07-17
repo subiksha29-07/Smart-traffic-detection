@@ -1,0 +1,19 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+# Uvicorn 0.30 requires the legacy WebSocket API; WebSockets 16 removed it.
+websockets==12.0
+opencv-python-headless==4.10.0.84
+easyocr==1.7.1
+numpy==1.26.4
+pandas==2.2.2
+Pillow==10.3.0
+ultralytics==8.2.48
+torch==2.3.1
+torchvision==0.18.1
+python-multipart==0.0.9
+httpx==0.27.0
+imutils==0.5.4
+requests==2.32.3
+python-dotenv==1.2.2
+roboflow==1.1.46
+deep-sort-realtime==1.3.2

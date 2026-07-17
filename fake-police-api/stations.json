@@ -1,0 +1,42 @@
+[
+  {
+    "stationId": "STN001",
+    "stationName": "Andheri Traffic Police Station",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "contact": "022-26341234",
+    "jurisdiction": "Andheri West, Andheri East, Jogeshwari, Versova, DN Nagar"
+  },
+  {
+    "stationId": "STN002",
+    "stationName": "Connaught Place Traffic Police Station",
+    "city": "Delhi",
+    "state": "Delhi",
+    "contact": "011-23412345",
+    "jurisdiction": "Connaught Place, Patel Chowk, Rajiv Chowk, Barakhamba Road, Janpath"
+  },
+  {
+    "stationId": "STN003",
+    "stationName": "Bandra Traffic Police Station",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "contact": "022-26421100",
+    "jurisdiction": "Bandra West, Bandra East, Khar, Santacruz West"
+  },
+  {
+    "stationId": "STN004",
+    "stationName": "Lajpat Nagar Traffic Police Station",
+    "city": "Delhi",
+    "state": "Delhi",
+    "contact": "011-29834567",
+    "jurisdiction": "Lajpat Nagar, Defence Colony, South Extension, Greater Kailash I"
+  },
+  {
+    "stationId": "STN006",
+    "stationName": "MG Road Traffic Police Station",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "contact": "080-25321234",
+    "jurisdiction": "MG Road, Brigade Road, Residency Road, Lavelle Road, Richmond Circle"
+  }
+]

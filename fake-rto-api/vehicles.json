@@ -1,0 +1,52 @@
+[
+  {
+    "vehicleNumber": "MH12AB1234",
+    "ownerName": "Rahul Sharma",
+    "ownerEmail": "rahul.sharma@gmail.com",
+    "ownerContact": "9876543210",
+    "vehicleType": "Car",
+    "registrationDate": "2020-05-15",
+    "insuranceValid": true,
+    "pucValid": true
+  },
+  {
+    "vehicleNumber": "DL05CD5678",
+    "ownerName": "Priya Mehta",
+    "ownerEmail": "priya.mehta@gmail.com",
+    "ownerContact": "9123456780",
+    "vehicleType": "Bike",
+    "registrationDate": "2019-08-22",
+    "insuranceValid": true,
+    "pucValid": true
+  },
+  {
+    "vehicleNumber": "TN05CD5678",
+    "ownerName": "Subiksha",
+    "ownerEmail": "24ita51@karpagamtech.ac.in",
+    "ownerContact": "9790145126",
+    "vehicleType": "Bike",
+    "registrationDate": "2019-08-22",
+    "insuranceValid": true,
+    "pucValid": true 
+  },
+  {
+    "vehicleNumber": "TN04TH5126",
+    "ownerName": "Sivanivetha",
+    "ownerEmail": "24ita45@karpagamtech.ac.in",
+    "ownerContact": "8110011598",
+    "vehicleType": "Car",
+    "registrationDate": "2022-08-10",
+    "insuranceValid": true,
+    "pucValid": true 
+  },
+  {
+    "vehicleNumber": "TN48SM1234",
+    "ownerName": "Keerthana",
+    "ownerEmail": "24csa48@karpagamtech.ac.in",
+    "ownerContact": "9384140248",
+    "vehicleType": "Bike",
+    "registrationDate": "2024-10-20",
+    "insuranceValid": true,
+    "pucValid": true 
+  }
+]

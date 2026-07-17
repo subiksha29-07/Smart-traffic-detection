@@ -1,0 +1,47 @@
+[
+  {
+    "officerId": "OFF001",
+    "name": "Inspector Rajesh Kumar",
+    "email": "rajesh.kumar@traffic.gov.in",
+    "badge": "MH-2345",
+    "stationId": "STN001",
+    "rank": "Inspector",
+    "contact": "9988776655"
+  },
+  {
+    "officerId": "OFF002",
+    "name": "Sub-Inspector Kavita Singh",
+    "email": "kavita.singh@traffic.gov.in",
+    "badge": "DL-1122",
+    "stationId": "STN002",
+    "rank": "Sub-Inspector",
+    "contact": "9876001122"
+  },
+  {
+    "officerId": "OFF003",
+    "name": "Constable Arjun Mehta",
+    "email": "arjun.mehta@traffic.gov.in",
+    "badge": "MH-3301",
+    "stationId": "STN001",
+    "rank": "Constable",
+    "contact": "9812345670"
+  },
+  {
+    "officerId": "OFF004",
+    "name": "Inspector Priya Nair",
+    "email": "priya.nair@traffic.gov.in",
+    "badge": "DL-4456",
+    "stationId": "STN002",
+    "rank": "Inspector",
+    "contact": "9765432109"
+  },
+  {
+    "officerId": "OFF005",
+    "name": "Sub-Inspector Rohit Sharma",
+    "email": "rohit.sharma@traffic.gov.in",
+    "badge": "MH-5512",
+    "stationId": "STN001",
+    "rank": "Sub-Inspector",
+    "contact": "9654321087"
+  }
+]

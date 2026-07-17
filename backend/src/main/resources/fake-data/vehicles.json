@@ -1,0 +1,32 @@
+[
+  {
+    "vehicleNumber": "MH12AB1234",
+    "ownerName": "Rahul Sharma",
+    "ownerEmail": "rahul.sharma@gmail.com",
+    "ownerContact": "9876543210",
+    "vehicleType": "Car",
+    "registrationDate": "2020-05-15",
+    "insuranceValid": true,
+    "pucValid": true
+  },
+  {
+    "vehicleNumber": "DL05CD5678",
+    "ownerName": "Priya Mehta",
+    "ownerEmail": "priya.mehta@gmail.com",
+    "ownerContact": "9123456780",
+    "vehicleType": "Bike",
+    "registrationDate": "2019-08-22",
+    "insuranceValid": true,
+    "pucValid": false
+  },
+  {
+    "vehicleNumber": "TN05CD5678",
+    "ownerName": "Sivanivetha",
+    "ownerEmail": "sivanivetha@gmail.com",
+    "ownerContact": "8110011598",
+    "vehicleType": "Bike",
+    "registrationDate": "2019-08-22",
+    "insuranceValid": true,
+    "pucValid": false
+  }
+]
